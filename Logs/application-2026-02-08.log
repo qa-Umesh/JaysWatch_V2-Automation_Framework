@@ -1,0 +1,39 @@
+2026-02-08 16:20:35 [main] INFO  base.BaseTest - Browser opened: ChromeDriver: chrome on mac (5229e2503072ec9bedaa1055d3b6112c)
+2026-02-08 16:20:35 [main] INFO  base.BaseTest - Opening the URL..ChromeDriver: chrome on mac (5229e2503072ec9bedaa1055d3b6112c)
+2026-02-08 16:20:54 [main] INFO  base.BaseTest - Browser is set to FullScreen
+2026-02-08 16:20:54 [main] INFO  base.BaseTest - Logged in into the System.. 
+2026-02-08 16:20:54 [main] INFO  base.BaseTest - Browser is closing
+2026-02-08 17:42:43 [main] INFO  base.BaseTest - Browser opened: ChromeDriver: chrome on mac (7e9a42176ea41543cf7cc7f112130b1e)
+2026-02-08 17:42:43 [main] INFO  base.BaseTest - Opening the URL..ChromeDriver: chrome on mac (7e9a42176ea41543cf7cc7f112130b1e)
+2026-02-08 17:43:09 [main] INFO  base.BaseTest - Browser is set to FullScreen
+2026-02-08 17:43:09 [main] INFO  base.BaseTest - Logged in into the System.. 
+2026-02-08 17:43:09 [main] INFO  base.BaseTest - Browser is closing
+2026-02-08 17:53:41 [main] INFO  base.BaseTest - Browser opened: ChromeDriver: chrome on mac (cacba510ed0b0717cbbf6fcebb8e7c59)
+2026-02-08 17:53:41 [main] INFO  base.BaseTest - Opening the URL..ChromeDriver: chrome on mac (cacba510ed0b0717cbbf6fcebb8e7c59)
+2026-02-08 17:53:44 [main] INFO  base.BaseTest - Browser is set to FullScreen
+2026-02-08 17:53:44 [main] INFO  base.BaseTest - Logged in into the System.. 
+2026-02-08 17:53:44 [main] INFO  base.BaseTest - Browser is closing
+2026-02-08 17:54:51 [main] INFO  base.BaseTest - Browser opened: ChromeDriver: chrome on mac (9df86246377e3180b328056439958f0f)
+2026-02-08 17:54:51 [main] INFO  base.BaseTest - Opening the URL..ChromeDriver: chrome on mac (9df86246377e3180b328056439958f0f)
+2026-02-08 17:54:52 [main] INFO  base.BaseTest - Browser is set to FullScreen
+2026-02-08 17:54:52 [main] INFO  base.BaseTest - Logged in into the System.. 
+2026-02-08 17:54:53 [main] INFO  base.BaseTest - Browser is closing
+2026-02-08 20:09:14 [main] INFO  base.BaseTest - Browser opened: ChromeDriver: chrome on mac (382845bac270a5e3b1b16541f7a1b77d)
+2026-02-08 20:09:14 [main] INFO  base.BaseTest - Opening the URL..ChromeDriver: chrome on mac (382845bac270a5e3b1b16541f7a1b77d)
+2026-02-08 20:09:29 [main] INFO  base.BaseTest - Browser is set to FullScreen
+2026-02-08 20:09:29 [main] INFO  base.BaseTest - Logged in into the System.. 
+2026-02-08 20:11:44 [main] INFO  base.BaseTest - Browser opened: ChromeDriver: chrome on mac (8a80ebd9e1bdb78ace96de157f38d624)
+2026-02-08 20:11:44 [main] INFO  base.BaseTest - Opening the URL..ChromeDriver: chrome on mac (8a80ebd9e1bdb78ace96de157f38d624)
+2026-02-08 20:11:46 [main] INFO  base.BaseTest - Browser is set to FullScreen
+2026-02-08 20:11:47 [main] INFO  base.BaseTest - Logged in into the System.. 
+2026-02-08 20:11:57 [main] INFO  base.BaseTest - Browser is closing
+2026-02-08 20:14:07 [main] INFO  base.BaseTest - Browser opened: ChromeDriver: chrome on mac (ade0838a84679beea729a4513dccbc6e)
+2026-02-08 20:14:07 [main] INFO  base.BaseTest - Opening the URL..ChromeDriver: chrome on mac (ade0838a84679beea729a4513dccbc6e)
+2026-02-08 20:14:14 [main] INFO  base.BaseTest - Browser is set to FullScreen
+2026-02-08 20:14:14 [main] INFO  base.BaseTest - Logged in into the System.. 
+2026-02-08 20:14:17 [main] INFO  base.BaseTest - Browser is closing
+2026-02-08 20:15:09 [main] INFO  base.BaseTest - Browser opened: ChromeDriver: chrome on mac (b3761458abf04b273d2d71a95cf18869)
+2026-02-08 20:15:09 [main] INFO  base.BaseTest - Opening the URL..ChromeDriver: chrome on mac (b3761458abf04b273d2d71a95cf18869)
+2026-02-08 20:15:13 [main] INFO  base.BaseTest - Browser is set to FullScreen
+2026-02-08 20:15:13 [main] INFO  base.BaseTest - Logged in into the System.. 
+2026-02-08 20:15:23 [main] INFO  base.BaseTest - Browser is closing

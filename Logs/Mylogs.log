@@ -1,0 +1,5 @@
+2026-02-09 18:02:30 [main] INFO  base.BaseTest - Browser opened: ChromeDriver: chrome on mac (faf74c153265e1acba4fd1d341d0b874)
+2026-02-09 18:02:30 [main] INFO  base.BaseTest - Opening the URL..ChromeDriver: chrome on mac (faf74c153265e1acba4fd1d341d0b874)
+2026-02-09 18:02:33 [main] INFO  base.BaseTest - Browser is set to FullScreen
+2026-02-09 18:02:33 [main] INFO  base.BaseTest - Logged in into the System.. 
+2026-02-09 18:02:37 [main] INFO  base.BaseTest - Browser is closing
